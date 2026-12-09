@@ -1,4 +1,3 @@
-
 import './App.css'
 
 const skills = [
@@ -124,11 +123,12 @@ function App() {
 
         
         <section id="projects" className="content-section">
-          <p className="eyebrow">03 / FEATURED PROJECT</p>
+          <p className="eyebrow">03 / FEATURED PROJECTS</p>
           <h2>Building solutions with real-world impact.</h2>
           <p className="section-description">
-            A selection of projects focused on backend engineering,
-            scalable architectures and practical business solutions.
+            A selection of software solutions and web applications,
+            combining backend engineering, scalable architectures
+            and modern frontend development.
           </p>
 
           <article className="project-card">
@@ -253,6 +253,74 @@ function App() {
             </div>
 
         </section>
+
+        <article className="project-card">
+          <div className="project-number">02</div>
+
+          <div className="project-content">
+            <p className="project-type">
+              CORPORATE WEBSITE · FRONTEND DEVELOPMENT
+            </p>
+
+            <h3>EITECH SAS</h3>
+
+            <p>
+              A modern corporate website developed for EITECH SAS,
+              a Colombian technology company specializing in managed
+              printing services, equipment leasing, technical support
+              and technology solutions.
+            </p>
+
+            <p>
+              Designed and developed to establish a professional digital
+              presence, showcase the company's services and provide
+              a responsive browsing experience across desktop and mobile devices.
+            </p>
+
+            <h4 className="project-subtitle">Key Features</h4>
+
+            <ul className="project-features">
+              <li>Modern corporate design and responsive layouts</li>
+              <li>Company profile and business information</li>
+              <li>Managed printing and equipment leasing services</li>
+              <li>Technical support and technology product sections</li>
+              <li>Contact information and business communication channels</li>
+            </ul>
+
+            <h4 className="project-subtitle">Technology Stack</h4>
+
+            <div className="project-tags">
+              <span>React</span>
+              <span>TypeScript</span>
+              <span>Vite</span>
+              <span>Tailwind CSS</span>
+              <span>JavaScript</span>
+              <span>Responsive Design</span>
+              <span>Git</span>
+            </div>
+
+            <div className="project-actions">
+              <a
+                href="https://www.eitech.com.co/"
+                target="_blank"
+                rel="noreferrer"
+                className="project-link"
+              >
+                Visit Live Website ↗
+              </a>
+
+              <a
+                href="https://github.com/Javi9011/eitech-web"
+                target="_blank"
+                rel="noreferrer"
+                className="project-link"
+              >
+                View Source Code ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
 
 
         
@@ -418,7 +486,7 @@ function App() {
         </section>
 
         <section id="contact" className="contact-section">
-          <p className="eyebrow">05 / CONTACT</p>
+          <p className="eyebrow">06 / CONTACT</p>
           <h2>Let's build something great together.</h2>
           <p>
             Interested in working together or discussing a software
